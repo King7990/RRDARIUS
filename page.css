@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Flexbox {
+    display: flex;
+    justify-content: space-between;
+    background-color: transparent;
+    align-items: center;
+margin-top: 20px;
+font-family: sans-serif;
+}
+
+.Flexbox .logo {
+    margin-left: 30px;
+    color: #bdc1d8;
+
+}
+
+.Flexbox .link a {
+ text-decoration: none;
+ color: #000
+}
+
+.Flexbox .link a[href="link1"] {
+    margin-right: 30px;
+}
+
+.Flexbox .link a[href="link2"] {
+    margin-right: 30px;
+}
+
+.Flexbox .link a[href="link3"] {
+    margin-right: 30px;
+}
+
+.Flexbox .link a[href="link4"] {
+    margin-right: 30px;
+}
+
+.Flexbox .link .button1 {
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 30px;
+    padding: 5px 15px;
+}
+
+.mainpage {
+    margin-left: 30px;
+    font-family: sans-serif
+
+}
+
+.mainpage h1 {
+    font-size: 50px;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+
+.mainpage h2 {
+    margin-bottom: 20px;
+}
+
+.mainpage p {
+    margin-bottom: 20px;
+}
+
+.buttondiv {
+    
+}
+
+.buttondiv .button2 {
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px 20px;
+}
+
+.buttondiv .button3 {
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px 20px;
+    margin-left: 20px;
+}
+    
+
+
+
+
